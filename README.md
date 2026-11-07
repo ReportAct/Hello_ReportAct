@@ -1,11 +1,22 @@
-## Hey, this is KROISLEITNER.com 👋
+## Hey, this is ReportAct.com 👋
 
-![kroisleitner.com Logo](https://www.kroisleitner.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fkroisleitner-logo-light%403x.0eoh-1w4h4n0a.png&w=640&q=75)
+<img src="https://www.reportact.com/assets/email/logo.png" alt="ReportAct Logo" width="80" />
+
+**AI Risk, Governance & Compliance — proven, not just claimed.**
 
 ### OUR VISION
 
-We make your product organisation AI-ready — so you deliver value faster, scale better, and grow sustainably.
+We make compliance provable. ReportAct brings vendors, assets, AI systems and controls into one inventory — automated, sealed tamper-proof and ready for any auditor or supervisory authority at any time.
+
+### WHAT WE COVER
+
+`NIS2` · `DORA` · `ISO 27001` · `SOC 2` · `EU AI Act` · `GDPR` · `Cyber Resilience Act`
+
+- 🤖 **AI-assisted** vendor classification, risk and incident registers
+- 🔏 **Tamper-proof evidence** — RSA signature + RFC 3161 trusted timestamp
+- 📄 **Audit-ready reports** at the push of a button
+- 🇪🇺 **Built in Austria** for organisations in the DACH region and across the EU
 
 ### CONTACT US
 
-Contect us directly at https://www.kroisleitner.com/
+Contact us directly at https://www.reportact.com/kontakt.html or visit https://www.reportact.com
