@@ -10,7 +10,7 @@ We make compliance provable. ReportAct brings vendors, assets, AI systems and co
 
 ### WHAT WE COVER
 
-`NIS2` · `DORA` · `ISO 27001` · `SOC 2` · `EU AI Act` · `GDPR` · `Cyber Resilience Act`
+`NIS2` · `DORA` · `ISO 27001` · `ISO 42001` · `SOC 2` · `EU AI Act` · `GDPR` · `Cyber Resilience Act`
 
 - 🤖 **AI-assisted** vendor classification, risk and incident registers
 - 🔏 **Tamper-proof evidence** — RSA signature + RFC 3161 trusted timestamp
