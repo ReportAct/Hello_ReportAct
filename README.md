@@ -1,6 +1,6 @@
 ## Hey, this is ReportAct.com 👋
 
-<img src="https://www.reportact.com/assets/email/logo.png" alt="ReportAct Logo" width="80" />
+<img src="https://www.reportact.com/assets/email/logo.png" alt="ReportAct Logo" />
 
 **AI Risk, Governance & Compliance — proven, not just claimed.**
 
