@@ -2,7 +2,9 @@
 
 <img src="https://www.reportact.com/assets/email/logo.png" alt="ReportAct Logo" />
 
-**AI Risk, Governance & Compliance — proven, not just claimed.**
+**Live compliance for AI, supply chains and security.**
+
+ReportAct is a GRC and AI governance platform that continuously checks your environment, can automatically detect shadow AI and supplier risks, and keeps evidence cryptographically sealed — always ready for audit under NIS2, DORA, ISO 27001, EU AI Act, DSGVO, CRA, ISO 42001, SOC 2, and your own frameworks.
 
 ### OUR VISION
 
@@ -10,7 +12,7 @@ We make compliance provable. ReportAct brings vendors, assets, AI systems and co
 
 ### WHAT WE COVER
 
-`NIS2` · `DORA` · `ISO 27001` · `ISO 42001` · `SOC 2` · `EU AI Act` · `GDPR` · `Cyber Resilience Act`
+`NIS2` · `DORA` · `ISO 27001` · `ISO 42001` · `SOC 2` · `EU AI Act` · `GDPR` · `Cyber Resilience Act` · `Custom Controls` · `and more`
 
 - 🤖 **AI-assisted** vendor classification, risk and incident registers
 - 🔏 **Tamper-proof evidence** — RSA signature + RFC 3161 trusted timestamp
